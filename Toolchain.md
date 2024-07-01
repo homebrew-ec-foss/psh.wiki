@@ -1,8 +1,6 @@
-# Welcome to the psh wiki!
+## Environment
 
 Here's how to setup your toolchain and get started.
-
-## Environment
 
 > We prefer having a live GNU/Linux based or MacOS based environment.
 
@@ -26,4 +24,20 @@ Getting familiar with `git` is essential, we assume you have used GitHub before 
 
 ref: https://rowjee.com/blog/git_up_and_running
 
+Ask for someone to invite you to the GitHub org so you have push access and can start contributing.
+
+Clone our repository using the following url.
+
+```
+git clone git@github.com:psh-shell/psh.git
+```
+
 ## C, GCC and Makefiles
+
+Install `gcc` in a similar way, and run the following to see your project get built.
+
+```
+cd psh
+make
+```
+
